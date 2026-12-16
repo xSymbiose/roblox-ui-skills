@@ -1,0 +1,15 @@
+{
+  "name": "xsymbiose",
+  "description": "Roblox UI Skills: optimize your Roblox / Luau UI.",
+  "owner": {
+    "name": "xSymbiose",
+    "url": "https://github.com/xSymbiose"
+  },
+  "plugins": [
+    {
+      "name": "roblox-ui",
+      "source": "./",
+      "description": "Optimize your Roblox / Luau UI: the agent learns what is not optimized, what to do instead, and the mistakes never to make, from freezes on tab change, lists and search to UIs that look AI-made."
+    }
+  ]
+}

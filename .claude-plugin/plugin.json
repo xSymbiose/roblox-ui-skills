@@ -1,0 +1,18 @@
+{
+  "name": "roblox-ui",
+  "description": "Optimize your Roblox / Luau UI: the agent learns what is not optimized, what to do instead, and the mistakes never to make, from freezes on tab change, lists and search to UIs that look AI-made.",
+  "version": "1.0.0",
+  "author": {
+    "name": "xSymbiose",
+    "url": "https://github.com/xSymbiose"
+  },
+  "repository": "https://github.com/xSymbiose/roblox-ui-skills",
+  "license": "MIT",
+  "keywords": [
+    "roblox",
+    "luau",
+    "ui",
+    "performance",
+    "executor"
+  ]
+}

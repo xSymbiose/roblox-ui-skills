@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="960" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">Roblox UI Skills: Optimize your UI</title>
+  <desc id="desc">Animated preview. Worst frame before and after the skills: tab change 100 ms to 9 ms, opening a 219-item folder 62 ms to 24 ms, searching 680 items 86 ms to 19 ms, scrolling a big grid 15 ms to 9 ms, and frame time while typing, spiky before and flat after.</desc>
+  <style>
+  .t { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .fade { animation: fade 5.0s cubic-bezier(.16,1,.3,1) infinite both; }
+  .grow { transform-box: fill-box; transform-origin: left center; animation: grow 5.0s cubic-bezier(.16,1,.3,1) infinite both; }
+  .growAfter { transform-box: fill-box; transform-origin: left center; animation: growAfter 5.0s cubic-bezier(.16,1,.3,1) infinite both; }
+  .valBefore { animation: valBefore 5.0s ease infinite both; }
+  .valAfter { animation: valAfter 5.0s ease infinite both; }
+  .dimBefore { animation: dimBefore 5.0s ease infinite both; }
+  .drawBefore { stroke-dasharray: 1400; animation: drawBefore 5.0s cubic-bezier(.4,0,.2,1) infinite both; }
+  .drawAfter { stroke-dasharray: 1400; animation: drawAfter 5.0s cubic-bezier(.4,0,.2,1) infinite both; }
+  .note { animation: note 5.0s ease infinite both; }
+
+  @keyframes fade { 0% { opacity: 0; transform: translateY(6px); } 5%, 90% { opacity: 1; transform: translateY(0); } 96%, 100% { opacity: 0; transform: translateY(0); } }
+  @keyframes grow { 0%, 3% { transform: scaleX(0); opacity: 1; } 13%, 24% { transform: scaleX(1); opacity: 1; } 28%, 90% { transform: scaleX(1); opacity: .45; } 96%, 100% { transform: scaleX(1); opacity: 0; } }
+  @keyframes growAfter { 0%, 26% { transform: scaleX(0); opacity: 1; } 36%, 90% { transform: scaleX(1); opacity: 1; } 96%, 100% { transform: scaleX(1); opacity: 0; } }
+  @keyframes valBefore { 0%, 11% { opacity: 0; } 15%, 25% { opacity: 1; } 29%, 90% { opacity: .45; } 96%, 100% { opacity: 0; } }
+  @keyframes valAfter { 0%, 33% { opacity: 0; transform: translateX(-6px); } 38%, 90% { opacity: 1; transform: translateX(0); } 96%, 100% { opacity: 0; transform: translateX(0); } }
+  @keyframes dimBefore { 0%, 25% { opacity: 1; } 29%, 100% { opacity: .35; } }
+  @keyframes drawBefore { 0%, 4% { stroke-dashoffset: 1400; opacity: 1; } 22%, 25% { stroke-dashoffset: 0; opacity: 1; } 30%, 90% { stroke-dashoffset: 0; opacity: .25; } 96%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+  @keyframes drawAfter { 0%, 26% { stroke-dashoffset: 1400; opacity: 1; } 44%, 90% { stroke-dashoffset: 0; opacity: 1; } 96%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+  @keyframes note { 0%, 40% { opacity: 0; } 46%, 90% { opacity: 1; } 96%, 100% { opacity: 0; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    .fade, .grow, .growAfter, .valBefore, .valAfter, .dimBefore, .drawBefore, .drawAfter, .note { animation: none; }
+    .drawBefore { opacity: .25; }
+  }
+</style>
+  <rect width="1280" height="640" fill="#0f0f12"/>
+  <rect x="40" y="40" width="1200" height="560" rx="18" fill="#15151a" stroke="#ffffff" stroke-opacity="0.07"/>
+  <g class="t">
+    <g class="fade">
+      <text x="112" y="118" fill="#f2f2f4" font-size="42" font-weight="600">Roblox UI Skills</text>
+      <text x="112" y="156" fill="#9a9aa3" font-size="22">Optimize your UI: worst frame before and after, measured in a real game</text>
+    </g>
+    <g class="fade" style="animation-delay:0.00s">
+      <text x="112" y="206" fill="#d8d8de" font-size="19">Come back to a tab with a 219-tile grid</text>
+    </g>
+    <rect class="grow" style="animation-delay:0.00s" x="112" y="218" width="720" height="12" rx="6" fill="#4a4a53"/>
+    <text class="valBefore" style="animation-delay:0.00s" x="846" y="229" fill="#8a8a93" font-size="17">100 ms</text>
+    <rect class="growAfter" style="animation-delay:0.00s" x="112" y="236" width="65" height="12" rx="6" fill="#a78bfa"/>
+    <text class="valAfter" style="animation-delay:0.00s" x="191" y="247" fill="#f2f2f4" font-size="17" font-weight="600">9 ms</text>
+    <g class="fade" style="animation-delay:0.07s">
+      <text x="112" y="276" fill="#d8d8de" font-size="19">Open a folder of 219 items</text>
+    </g>
+    <rect class="grow" style="animation-delay:0.07s" x="112" y="288" width="446" height="12" rx="6" fill="#4a4a53"/>
+    <text class="valBefore" style="animation-delay:0.07s" x="572" y="299" fill="#8a8a93" font-size="17">62 ms</text>
+    <rect class="growAfter" style="animation-delay:0.07s" x="112" y="306" width="173" height="12" rx="6" fill="#a78bfa"/>
+    <text class="valAfter" style="animation-delay:0.07s" x="299" y="317" fill="#f2f2f4" font-size="17" font-weight="600">24 ms</text>
+    <g class="fade" style="animation-delay:0.14s">
+      <text x="112" y="346" fill="#d8d8de" font-size="19">Search across 680 items</text>
+    </g>
+    <rect class="grow" style="animation-delay:0.14s" x="112" y="358" width="619" height="12" rx="6" fill="#4a4a53"/>
+    <text class="valBefore" style="animation-delay:0.14s" x="745" y="369" fill="#8a8a93" font-size="17">86 ms</text>
+    <rect class="growAfter" style="animation-delay:0.14s" x="112" y="376" width="137" height="12" rx="6" fill="#a78bfa"/>
+    <text class="valAfter" style="animation-delay:0.14s" x="263" y="387" fill="#f2f2f4" font-size="17" font-weight="600">19 ms</text>
+    <g class="fade" style="animation-delay:0.21s">
+      <text x="112" y="416" fill="#d8d8de" font-size="19">Scroll a big grid</text>
+    </g>
+    <rect class="grow" style="animation-delay:0.21s" x="112" y="428" width="108" height="12" rx="6" fill="#4a4a53"/>
+    <text class="valBefore" style="animation-delay:0.21s" x="234" y="439" fill="#8a8a93" font-size="17">15 ms</text>
+    <rect class="growAfter" style="animation-delay:0.21s" x="112" y="446" width="65" height="12" rx="6" fill="#a78bfa"/>
+    <text class="valAfter" style="animation-delay:0.21s" x="191" y="457" fill="#f2f2f4" font-size="17" font-weight="600">9 ms</text>
+    <g class="fade" style="animation-delay:.2s">
+      <text x="112" y="478" fill="#8a8a93" font-size="16">Frame time while typing in a search</text>
+      <line x1="112" y1="554" x2="1168" y2="554" stroke="#ffffff" stroke-opacity="0.08"/>
+      <line x1="112" y1="540.2" x2="1168" y2="540.2" stroke="#ffffff" stroke-opacity="0.06" stroke-dasharray="4 6"/>
+      <text x="1168" y="534.2" fill="#6a6a73" font-size="13" text-anchor="end">20 ms</text>
+    </g>
+    <polyline class="drawBefore" points="112.0,549.5 120.9,549.9 129.7,548.9 138.6,550.1 147.5,549.1 156.4,549.5 165.2,550.1 174.1,549.2 183.0,550.1 191.9,549.3 200.7,550.1 209.6,550.0 218.5,549.3 227.4,548.5 236.2,520.4 245.1,496.5 254.0,549.0 262.9,549.4 271.7,548.2 280.6,550.1 289.5,548.4 298.4,549.6 307.2,549.9 316.1,550.0 325.0,549.6 333.8,548.5 342.7,549.8 351.6,549.0 360.5,548.9 369.3,549.4 378.2,549.1 387.1,550.1 396.0,550.1 404.8,549.8 413.7,548.8 422.6,549.3 431.5,549.6 440.3,549.0 449.2,517.9 458.1,548.6 467.0,548.8 475.8,549.7 484.7,549.0 493.6,549.1 502.5,548.4 511.3,548.7 520.2,549.6 529.1,548.2 537.9,550.0 546.8,549.3 555.7,548.6 564.6,549.9 573.4,549.2 582.3,550.1 591.2,548.8 600.1,548.6 608.9,549.0 617.8,548.4 626.7,549.6 635.6,548.8 644.4,549.0 653.3,512.7 662.2,496.6 671.1,505.9 679.9,550.1 688.8,548.8 697.7,548.9 706.6,548.2 715.4,548.5 724.3,549.6 733.2,549.4 742.1,548.8 750.9,550.2 759.8,549.3 768.7,549.9 777.5,550.0 786.4,550.1 795.3,548.6 804.2,549.9 813.0,549.7 821.9,549.4 830.8,548.4 839.7,550.0 848.5,549.3 857.4,498.6 866.3,548.5 875.2,548.4 884.0,549.6 892.9,549.4 901.8,549.5 910.7,548.4 919.5,548.2 928.4,549.9 937.3,549.8 946.2,549.7 955.0,549.7 963.9,549.2 972.8,549.0 981.6,549.7 990.5,550.2 999.4,549.3 1008.3,509.1 1017.1,505.0 1026.0,549.1 1034.9,548.9 1043.8,548.8 1052.6,550.1 1061.5,548.4 1070.4,548.6 1079.3,548.4 1088.1,548.6 1097.0,549.4 1105.9,549.4 1114.8,550.0 1123.6,548.9 1132.5,550.1 1141.4,550.1 1150.3,549.8 1159.1,549.9 1168.0,549.5" fill="none" stroke="#6a6a73" stroke-width="2" stroke-linejoin="round"/>
+    <polyline class="drawAfter" points="112.0,550.1 120.9,550.2 129.7,549.9 138.6,550.0 147.5,549.5 156.4,550.2 165.2,548.4 174.1,548.9 183.0,549.9 191.9,549.7 200.7,549.5 209.6,549.5 218.5,550.0 227.4,548.5 236.2,543.5 245.1,549.2 254.0,550.0 262.9,550.0 271.7,549.5 280.6,549.7 289.5,548.5 298.4,549.9 307.2,550.2 316.1,548.2 325.0,549.1 333.8,549.9 342.7,549.1 351.6,550.2 360.5,549.1 369.3,548.2 378.2,548.4 387.1,548.8 396.0,549.7 404.8,549.5 413.7,549.9 422.6,548.6 431.5,549.1 440.3,548.6 449.2,549.5 458.1,549.8 467.0,548.5 475.8,548.2 484.7,548.4 493.6,548.5 502.5,548.5 511.3,548.7 520.2,549.7 529.1,549.1 537.9,549.5 546.8,550.2 555.7,550.2 564.6,549.6 573.4,549.7 582.3,548.8 591.2,548.2 600.1,549.3 608.9,548.3 617.8,548.2 626.7,548.2 635.6,549.5 644.4,549.8 653.3,544.8 662.2,549.8 671.1,548.9 679.9,548.4 688.8,548.5 697.7,549.2 706.6,548.9 715.4,548.6 724.3,550.0 733.2,548.8 742.1,548.3 750.9,548.6 759.8,548.7 768.7,549.2 777.5,549.8 786.4,548.6 795.3,549.5 804.2,548.6 813.0,548.2 821.9,549.4 830.8,549.4 839.7,548.3 848.5,548.7 857.4,549.9 866.3,549.9 875.2,549.9 884.0,548.3 892.9,548.5 901.8,549.9 910.7,548.5 919.5,548.2 928.4,548.9 937.3,549.5 946.2,549.1 955.0,549.9 963.9,550.2 972.8,548.2 981.6,548.9 990.5,549.1 999.4,548.3 1008.3,541.5 1017.1,548.5 1026.0,549.8 1034.9,549.7 1043.8,549.6 1052.6,549.7 1061.5,549.0 1070.4,549.7 1079.3,549.3 1088.1,549.9 1097.0,548.3 1105.9,549.5 1114.8,549.3 1123.6,549.0 1132.5,548.3 1141.4,549.3 1150.3,548.3 1159.1,549.2 1168.0,549.1" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-linejoin="round"/>
+    <g class="note">
+      <text x="1168" y="118" fill="#a78bfa" font-size="18" font-weight="600" text-anchor="end">Same design</text>
+      <text x="1168" y="144" fill="#9a9aa3" font-size="16" text-anchor="end">Only the work behind it changed</text>
+    </g>
+    <g class="fade" style="animation-delay:.25s" font-size="15" fill="#8a8a93">
+      <rect x="112" y="574" width="12" height="12" rx="6" fill="#4a4a53"/>
+      <text x="132" y="585">Before</text>
+      <rect x="204" y="574" width="12" height="12" rx="6" fill="#a78bfa"/>
+      <text x="224" y="585">With the skills</text>
+    </g>
+  </g>
+</svg>
